@@ -12,6 +12,7 @@ dist/
 build/
 .next/
 out/
+.vercel
 
 # IDE
 .vscode/
@@ -44,3 +45,4 @@ AI_Customer_Management_System_Overview.md
 Frontend_Implementation_Plan.md
 rules.md
 demo.json
+VERCEL_DEPLOY_GUIDE.md
